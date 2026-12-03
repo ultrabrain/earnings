@@ -1,5 +1,5 @@
 window.EC = {
-  STAMP: "1 Dec 2026 close · synced 3 Dec 06:08 KUL",
+  STAMP: "1 Dec 2026 close · synced 3 Dec 21:11 KUL",
   DATA: [
 {t:"INTU", c:"Intuit", s:"Enterprise SaaS", d:"2026-12-17", conf:false, fq:"Q1 FY27", et:"4:30 PM", px:273.72, chg:1.18, ytd:-58.1, vol:49.3, sup:250.56, res:371.25, hi6:371.25, ath:false},
 {t:"CRM", c:"Salesforce", s:"Enterprise SaaS", d:"2027-03-04", conf:false, fq:"Q1 FY28", et:"5:00 PM", px:194.49, chg:0.48, ytd:-26.08, vol:39.1, sup:146.06, res:267.8, hi6:267.8, ath:false},
@@ -29,7 +29,7 @@ window.EC = {
 {t:"GOOG", c:"Alphabet", s:"Hyperscaler", d:"2027-02-04", conf:false, fq:"Q4 2026", et:"4:00 PM", px:296.6, chg:1.65, ytd:-5.3, vol:40.2, sup:260.69, res:381.56, hi6:381.56, ath:false},
 {t:"META", c:"Meta Platforms", s:"Hyperscaler", d:"2027-01-28", conf:false, fq:"Q4 2026", et:"4:05 PM", px:647.97, chg:2.29, ytd:-1.58, vol:48.2, sup:524.08, res:779.82, hi6:779.82, ath:false},
 {t:"TEAM", c:"Atlassian", s:"Enterprise SaaS", d:"2027-02-05", conf:false, fq:"Q2 FY27", et:"5:00 PM", px:146.13, chg:0.79, ytd:-9.87, vol:60.4, sup:74.41, res:229.96, hi6:229.96, ath:false},
-{t:"QCOM", c:"Qualcomm", s:"Semiconductor", d:"2027-02-04", conf:false, fq:"Q1 FY27", et:"5:00 PM", px:170.67, chg:-0.04, ytd:1.34, vol:60.1, sup:142.12, res:232.18, hi6:252.78, ath:false},
+{t:"QCOM", c:"Qualcomm", s:"Semiconductor", d:"2027-02-04", conf:false, fq:"Q1 FY27", et:"5:00 PM", px:169.73, chg:-0.04, ytd:1.34, vol:60.1, sup:141.33, res:230.9, hi6:251.38, ath:false},
 {t:"NET", c:"Cloudflare", s:"Cybersecurity", d:"2027-02-10", conf:false, fq:"Q4 2026", et:"5:00 PM", px:332.5, chg:0.23, ytd:68.65, vol:73.8, sup:212.32, res:370.35, hi6:370.35, ath:false},
 {t:"AAPL", c:"Apple", s:"Hyperscaler", d:"2027-01-29", conf:false, fq:"Q1 FY27", et:"4:30 PM", px:351.19, chg:-0.79, ytd:29.63, vol:21.9, sup:273.31, res:360.83, hi6:360.83, ath:false},
 {t:"AMZN", c:"Amazon", s:"Hyperscaler", d:"2027-02-05", conf:false, fq:"Q4 2026", et:"4:30 PM", px:262.48, chg:1.45, ytd:13.72, vol:35.1, sup:225.55, res:287.2, hi6:287.2, ath:false},
