@@ -1,5 +1,5 @@
 window.EC = {
-  STAMP: "1 Dec 2026 close · synced 4 Dec 06:03 KUL",
+  STAMP: "1 Dec 2026 close · synced 5 Dec 05:01 KUL",
   DATA: [
 {t:"INTU", c:"Intuit", s:"Enterprise SaaS", d:"2026-12-17", conf:false, fq:"Q1 FY27", et:"4:30 PM", px:273.72, chg:1.18, ytd:-58.1, vol:49.3, sup:250.56, res:371.25, hi6:371.25, ath:false},
 {t:"CRM", c:"Salesforce", s:"Enterprise SaaS", d:"2027-03-04", conf:false, fq:"Q1 FY28", et:"5:00 PM", px:194.49, chg:0.48, ytd:-26.08, vol:39.1, sup:146.06, res:267.8, hi6:267.8, ath:false},
@@ -42,7 +42,7 @@ window.EC = {
 {t:"DDOG", c:"Datadog", s:"Enterprise SaaS", d:"2027-02-11", conf:false, fq:"Q4 2026", et:"8:00 AM", px:184.87, chg:8.2, ytd:35.94, vol:73.0, sup:149.84, res:300.68, hi6:300.68, ath:false},
 {t:"HUBS", c:"HubSpot", s:"Enterprise SaaS", d:"2027-02-11", conf:false, fq:"Q4 2026", et:"5:00 PM", px:200.07, chg:0.54, ytd:-50.14, vol:61.7, sup:169.63, res:271.6, hi6:271.6, ath:false},
 {t:"FIG", c:"Figma", s:"Enterprise SaaS", d:"2027-02-18", conf:false, fq:"Q3 2026", et:"5:00 PM", px:17.46, chg:2.28, ytd:-53.28, vol:65.4, sup:15.71, res:31.22, hi6:31.22, ath:false},
-{t:"WDC", c:"Western Digital", s:"Semiconductor", d:"2027-01-29", conf:false, fq:"Q2 FY27", et:"4:30 PM", px:337.22, chg:4.85, ytd:95.96, vol:89.6, sup:244.77, res:799.61, hi6:799.61, ath:false},
+{t:"WDC", c:"Western Digital", s:"Semiconductor", d:"2027-01-29", conf:false, fq:"Q2 FY27", et:"4:30 PM", px:337.04, chg:4.85, ytd:95.96, vol:89.6, sup:244.64, res:799.19, hi6:799.19, ath:false},
 {t:"SNDK", c:"SanDisk", s:"Semiconductor", d:"2027-02-16", conf:false, fq:"Q1 FY27", et:"4:30 PM", px:93.87, chg:4.5, ytd:216.35, vol:109.1, sup:67.02, res:294.3, hi6:294.3, ath:false}
   ]
 };
