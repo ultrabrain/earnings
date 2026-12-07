@@ -1,5 +1,5 @@
 window.EC = {
-  STAMP: "1 Dec 2026 close · synced 6 Dec 10:41 KUL",
+  STAMP: "1 Dec 2026 close · synced 7 Dec 21:09 KUL",
   DATA: [
 {t:"INTU", c:"Intuit", s:"Enterprise SaaS", d:"2026-12-17", conf:false, fq:"Q1 FY27", et:"4:30 PM", px:273.72, chg:1.18, ytd:-58.1, vol:49.3, sup:250.56, res:371.25, hi6:371.25, ath:false},
 {t:"CRM", c:"Salesforce", s:"Enterprise SaaS", d:"2027-03-04", conf:false, fq:"Q1 FY28", et:"5:00 PM", px:194.49, chg:0.48, ytd:-26.08, vol:39.1, sup:146.06, res:267.8, hi6:267.8, ath:false},
@@ -26,7 +26,7 @@ window.EC = {
 {t:"STX", c:"Seagate Technology", s:"Semiconductor", d:"2027-01-27", conf:false, fq:"Q2 FY27", et:"4:30 PM", px:593.65, chg:5.33, ytd:116.27, vol:91.2, sup:432.04, res:1143.27, hi6:1143.27, ath:false},
 {t:"NOW", c:"ServiceNow", s:"Enterprise SaaS", d:"2027-01-28", conf:false, fq:"Q4 2026", et:"5:00 PM", px:90.58, chg:-0.11, ytd:-40.87, vol:76.9, sup:86.85, res:159.5, hi6:159.5, ath:false},
 {t:"MSFT", c:"Microsoft", s:"Hyperscaler", d:"2027-01-28", conf:false, fq:"Q2 FY27", et:"4:05 PM", px:475.46, chg:-2.41, ytd:-0.87, vol:28.2, sup:347.87, res:558.07, hi6:558.07, ath:false},
-{t:"GOOG", c:"Alphabet", s:"Hyperscaler", d:"2027-02-04", conf:false, fq:"Q4 2026", et:"4:00 PM", px:296.6, chg:1.65, ytd:-5.3, vol:40.2, sup:260.69, res:381.56, hi6:381.56, ath:false},
+{t:"GOOG", c:"Alphabet", s:"Hyperscaler", d:"2027-02-04", conf:false, fq:"Q4 2026", et:"4:00 PM", px:296.37, chg:1.65, ytd:-5.3, vol:40.2, sup:260.49, res:381.26, hi6:381.26, ath:false},
 {t:"META", c:"Meta Platforms", s:"Hyperscaler", d:"2027-01-28", conf:false, fq:"Q4 2026", et:"4:05 PM", px:647.97, chg:2.29, ytd:-1.58, vol:48.2, sup:524.08, res:779.82, hi6:779.82, ath:false},
 {t:"TEAM", c:"Atlassian", s:"Enterprise SaaS", d:"2027-02-05", conf:false, fq:"Q2 FY27", et:"5:00 PM", px:146.13, chg:0.79, ytd:-9.87, vol:60.4, sup:74.41, res:229.96, hi6:229.96, ath:false},
 {t:"QCOM", c:"Qualcomm", s:"Semiconductor", d:"2027-02-04", conf:false, fq:"Q1 FY27", et:"5:00 PM", px:169.73, chg:-0.04, ytd:1.34, vol:60.1, sup:141.33, res:230.9, hi6:251.38, ath:false},
