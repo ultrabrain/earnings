@@ -1,5 +1,5 @@
 window.EC = {
-  STAMP: "1 Dec 2026 close · synced 9 Dec 23:39 KUL",
+  STAMP: "1 Dec 2026 close · synced 10 Dec 00:09 KUL",
   DATA: [
 {t:"INTU", c:"Intuit", s:"Enterprise SaaS", d:"2026-12-17", conf:false, fq:"Q1 FY27", et:"4:30 PM", px:273.72, chg:1.18, ytd:-58.1, vol:49.3, sup:250.56, res:371.25, hi6:371.25, ath:false},
 {t:"CRM", c:"Salesforce", s:"Enterprise SaaS", d:"2027-03-04", conf:false, fq:"Q1 FY28", et:"5:00 PM", px:194.49, chg:0.48, ytd:-26.08, vol:39.1, sup:146.06, res:267.8, hi6:267.8, ath:false},
