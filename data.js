@@ -1,5 +1,5 @@
 window.EC = {
-  STAMP: "1 Dec 2026 close · synced 10 Dec 05:09 KUL",
+  STAMP: "1 Dec 2026 close · synced 10 Dec 21:44 KUL",
   DATA: [
 {t:"INTU", c:"Intuit", s:"Enterprise SaaS", d:"2026-12-17", conf:false, fq:"Q1 FY27", et:"4:30 PM", px:273.72, chg:1.18, ytd:-58.1, vol:49.3, sup:250.56, res:371.25, hi6:371.25, ath:false},
 {t:"CRM", c:"Salesforce", s:"Enterprise SaaS", d:"2027-03-04", conf:false, fq:"Q1 FY28", et:"5:00 PM", px:194.49, chg:0.48, ytd:-26.08, vol:39.1, sup:146.06, res:267.8, hi6:267.8, ath:false},
@@ -18,7 +18,7 @@ window.EC = {
 {t:"ORCL", c:"Oracle", s:"Server Hardware", d:"2026-12-15", conf:false, fq:"Q2 FY27", et:"5:00 PM", px:109.23, chg:-1.1, ytd:-43.21, vol:68.7, sup:99.34, res:218.93, hi6:247.22, ath:false},
 {t:"PATH", c:"UiPath", s:"Enterprise SaaS", d:"2027-02-11", conf:false, fq:"Q3 FY27", et:"5:00 PM", px:12.27, chg:1.49, ytd:-25.14, vol:59.4, sup:9.87, res:18.83, hi6:18.83, ath:false},
 {t:"MU", c:"Micron Technology", s:"Semiconductor", d:"2026-12-18", conf:false, fq:"Q4 FY26", et:"3:00 PM", px:731.58, chg:5.96, ytd:156.51, vol:91.0, sup:548.13, res:1254.61, hi6:1254.61, ath:false},
-{t:"TSM", c:"Taiwan Semiconductor", s:"Semiconductor", d:"2027-01-14", conf:false, fq:"Q4 2026", et:"2:00 AM", px:378.32, chg:3.54, ytd:25.46, vol:57.2, sup:318.48, res:487.47, hi6:487.47, ath:false},
+{t:"TSM", c:"Taiwan Semiconductor", s:"Semiconductor", d:"2027-01-14", conf:false, fq:"Q4 2026", et:"2:00 AM", px:377.15, chg:3.54, ytd:25.46, vol:57.2, sup:317.49, res:485.96, hi6:485.96, ath:false},
 {t:"MMM", c:"3M", s:"Industrial", d:"2027-01-19", conf:false, fq:"Q4 2026", et:"10:00 AM", px:190.81, chg:0.41, ytd:21.37, vol:30.2, sup:150.43, res:196.08, hi6:196.08, ath:false},
 {t:"TSLA", c:"Tesla", s:"Automotive", d:"2027-01-28", conf:false, fq:"Q4 2026", et:"5:30 PM", px:424.46, chg:2.59, ytd:-5.62, vol:52.8, sup:297.38, res:432.86, hi6:433.6, ath:false},
 {t:"IBM", c:"IBM", s:"Server Hardware", d:"2027-01-28", conf:false, fq:"Q4 2026", et:"5:00 PM", px:246.54, chg:0.53, ytd:-14.49, vol:30.7, sup:196.41, res:307.45, hi6:327.83, ath:false},
